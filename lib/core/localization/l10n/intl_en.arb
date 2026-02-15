@@ -1,0 +1,17 @@
+{
+  "@@locale": "en",
+  "appTitle": "StitchLink",
+  "login": "Login",
+  "signup": "Sign Up",
+  "email": "Email",
+  "password": "Password",
+  "forgotPassword": "Forgot Password?",
+  "welcomeBack": "Welcome Back!",
+  "home": "Home",
+  "search": "Search factories, products...",
+  "categories": "Categories",
+  "featuredFactories": "Featured Factories",
+  "requestQuote": "Request Quote",
+  "language": "Language",
+  "switchLanguage": "العربية"
+}

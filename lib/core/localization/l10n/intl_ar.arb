@@ -1,0 +1,17 @@
+{
+  "@@locale": "ar",
+  "appTitle": "ستيتش لينك",
+  "login": "تسجيل الدخول",
+  "signup": "إنشاء حساب",
+  "email": "البريد الإلكتروني",
+  "password": "كلمة المرور",
+  "forgotPassword": "نسيت كلمة المرور؟",
+  "welcomeBack": "مرحباً بعودتك!",
+  "home": "الرئيسية",
+  "search": "ابحث عن مصانع، منتجات...",
+  "categories": "التصنيفات",
+  "featuredFactories": "مصانع مميزة",
+  "requestQuote": "طلب عرض سعر",
+  "language": "اللغة",
+  "switchLanguage": "English"
+}
